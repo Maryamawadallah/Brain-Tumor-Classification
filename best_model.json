@@ -1,0 +1,1 @@
+{"best_model": "VGG19 (Model A)", "file": "best_vgg19.keras", "val_accuracy": 0.9766, "val_macro_f1": 0.9746, "test_accuracy": 0.9703}
