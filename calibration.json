@@ -1,0 +1,14 @@
+{
+  "method": "temperature_scaling",
+  "temperature": 1.2849999999999997,
+  "fitted_on": "validation",
+  "best_model": "VGG19",
+  "val_ece_raw": 0.008557063075188266,
+  "val_ece_cal": 0.0044725994438532335,
+  "test_ece_raw": 0.011666911915837505,
+  "test_ece_cal": 0.004847994478501226,
+  "val_brier_raw": 0.040763381349837285,
+  "val_brier_cal": 0.04035177500728181,
+  "test_brier_raw": 0.04716104262986419,
+  "test_brier_cal": 0.046209408032608645
+}
